@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 
-namespace PracticeQuestions
+namespace PracticeQuestions.Types
 {
     internal class DSA
     {
